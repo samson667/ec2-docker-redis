@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Users Profile</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>User Profiles</h1>
+        <p>Redis ক্যাশ ও RandomUser API থেকে আসা ইউজার লিস্ট</p>
+      </div>
+      <div class="controls">
+        <span id="sourceBadge" class="source-badge"></span>
+        <button id="reloadBtn" class="btn-reload" type="button">Reload</button>
+      </div>
+    </div>
+
+    <div id="usersGrid" class="users-grid"></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
