@@ -21,7 +21,7 @@ route.get("/info",async(req,res)=>{
                 'Userdata':response.data.results
             })
 
-        client.set( "user:1",JSON.stringify(response.data.results), "EX", 10)
+        client.set( "user:1",JSON.stringify(response.data.results), "EX", 35)
     
     }catch(error){
         console.log(error)
